@@ -1,49 +1,63 @@
-**About Me**
-Hi I'm Raklin, I’m a passionate Frontend Web Developer who enjoys building clean, responsive, and user-friendly web applications. I specialize in modern technologies like React, Tailwind CSS, and JavaScript, and I focus on creating smooth user experiences with visually appealing designs.
+# 👋 Hi, I'm Raklin Chakma
 
-I love turning ideas into real, functional products and continuously learning new tools and frameworks to improve my skills. Whether it’s developing dynamic interfaces or optimizing performance, I’m always excited to solve problems and bring creativity into my work.
+## 🚀 About Me
 
-I’m currently open to opportunities where I can grow as a developer, contribute to meaningful projects, and collaborate with others to build impactful digital experiences.
+I'm a passionate **Frontend Web Developer** who enjoys building fast, responsive, and user-friendly web applications. I work with modern technologies like **JavaScript, React, Next.js, Tailwind CSS, and MongoDB** to create clean, scalable, and engaging digital experiences.
 
-**Recent Working**
-- Frontend
-  - React
-  - Working on Next.js
-  - Tailwind CSS
-- Backend
-  - DB Management
+I enjoy turning ideas into real-world applications, writing clean and maintainable code, and continuously learning new technologies. I'm currently expanding my full-stack development skills while building projects that solve real problems.
 
+🌱 **Currently Learning**
+- Advanced Next.js
+- Backend Development with MongoDB
+- Full-Stack MERN Development
+- Performance Optimization & Best Practices
 
-  ## 🚀 Skills
+💼 **Open to**
+- Frontend Developer Opportunities
+- Junior Full-Stack Developer Roles
+- Open Source Collaboration
 
-### 💻 Frontend Development
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=html" />
-  <img src="https://skillicons.dev/icons?i=css" />
-  <img src="https://skillicons.dev/icons?i=js" />
-  <img src="https://skillicons.dev/icons?i=react" />
-  <img src="https://skillicons.dev/icons?i=tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" />
 </p>
 
-### ⚙️ Tools & Technologies
+### ⚙️ Backend & Database
 <p>
-  <img src="https://skillicons.dev/icons?i=git" />
-  <img src="https://skillicons.dev/icons?i=github" />
-  <img src="https://skillicons.dev/icons?i=vscode" />
-  <img src="https://skillicons.dev/icons?i=figma" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
 </p>
 
+### 🧰 Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm" />
+</p>
 
-## 📊 GitHub Stats
+---
+
+## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?usernam=raklinchakma021-pixel&show_icons=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api?username=raklinchakma021-pixel&show_icons=true&theme=radical&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raklinchakma021-pixel&layout=compact&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raklinchakma021-pixel&layout=compact&theme=radical&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=raklinchakma021-pixel&theme=radical" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=raklinchakma021-pixel&theme=radical&hide_border=true" />
 </p>
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: linkedin.com/in/raklin-chakma/
+- 🌐 Portfolio: https://raklin-portfolio.vercel.app/
+- 📧 Email: raklinchakma021@gmail.com
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
